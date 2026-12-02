@@ -1,4 +1,4 @@
-<h3 align="left">🏆 This is my GitHub profile. </h3>
+<h3 align="left">This is my GitHub profile. </h3>
 
 <!-- <p align="left"> 
   <img alt="Top Langs" height="200px" width="353px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuma-Tsukakoshi&layout=compact&show_icons=true&theme=synthwave" />
@@ -9,7 +9,7 @@
 )](https://github.com/ryo-ma/github-profile-trophy)   -->
 
 
-<h3 align="left">My Skills:</h3>
+<!-- <h3 align="left">My Skills:</h3>
  
 <h4 align="left">Frontend</h4>
 
@@ -22,7 +22,7 @@
 
 <h4 align="left">Others</h4> 
 
-[![My Skills](https://skillicons.dev/icons?i=aws,vercel,mysql,postgres,mongodb,docker,postman,arduino&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=aws,vercel,mysql,postgres,mongodb,docker,postman,arduino&theme=dark)](https://skillicons.dev) -->
 
 
 
